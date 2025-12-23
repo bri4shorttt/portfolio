@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink Studies — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --offwhite: #f7f7f5;
+      --gray: #8a8a8a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--offwhite);
+      color: var(--black);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.7;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 6vw, 5rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+      color: var(--gray);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      background: rgba(247,247,245,0.85);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--black);
+      margin-left: 1.5rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    section {
+      padding: 8rem 10vw;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%);
+      transition: transform 0.6s ease, filter 0.6s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+      filter: grayscale(0%);
+    }
+
+    .statement {
+      max-width: 700px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+    }
+
+    footer {
+      padding: 4rem 2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    footer a {
+      color: var(--black);
+      text-decoration: none;
+      border-bottom: 1px solid var(--black);
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 6rem 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div>INK</div>
+    <div>
+      <a href="#work">Work</a>
+      <a href="#statement">Statement</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div>
+      <h1>Ink Studies</h1>
+      <p>Black and white compositions exploring restraint, silence, and the residue of gesture.</p>
+    </div>
+  </header>
+
+  <section id="work">
+    <div class="gallery">
+      <img src="art1.jpg" alt="Ink artwork 1">
+      <img src="art2.jpg" alt="Ink artwork 2">
+      <img src="art3.jpg" alt="Ink artwork 3">
+      <img src="art4.jpg" alt="Ink artwork 4">
+      <img src="art5.jpg" alt="Ink artwork 5">
+      <img src="art6.jpg" alt="Ink artwork 6">
+    </div>
+  </section>
+
+  <section id="statement">
+    <div class="statement">
+      <p>
+        My work is an exercise in reduction. Ink allows no negotiation—only commitment.
+        Each line records a decision, each void holds weight. I am interested in how
+        restraint can speak louder than excess, and how absence becomes presence.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+    <p>Instagram: <a href="#">@yourhandle</a></p>
+  </section>
+
+  <footer>
+    © 2025 — Ink Portfolio
+  </footer>
+
+</body>
+</html>
